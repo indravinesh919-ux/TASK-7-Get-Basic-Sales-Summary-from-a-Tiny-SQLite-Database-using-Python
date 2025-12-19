@@ -1,0 +1,5 @@
+ Sales Summary:
+  product  total_quantity  total_revenue
+0  Laptop              40      2000000.0
+1  Mobile              75      1500000.0
+2  Tablet              35       525000.0
